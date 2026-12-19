@@ -37,15 +37,18 @@ After installation, restart pi or run `/reload` inside an interactive session.
 
 ## Development
 
+Use Node.js 22.x (at least 22.19.0) or 24.x and Bun 1.5.0. `npm test` runs Vitest on Node without Bun.
+`npm run check` runs TypeScript 7.1.2, Bun's built-in lint and format checks, and the lint policy fixtures.
+
 ```bash
-npm install
+npm ci
 npm test
 npm run typecheck
 npm run check
 pi -e ./src/index.ts
 ```
 
-The test suite uses vitest. TypeScript is strict, Node-only, and uses ESM imports with `.js` suffixes.
+Use `npm run lint:fix` to apply fixes and format the TypeScript files. The project uses strict TypeScript and ESM imports with `.js` suffixes.
 
 ## Origin
 
