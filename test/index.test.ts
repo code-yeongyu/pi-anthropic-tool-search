@@ -1,4 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
+
 import { addAnthropicToolSearchToPayload } from "../src/index.js";
 
 const TOOL_SEARCH_ENV = "PI_ANTHROPIC_TOOL_SEARCH";
